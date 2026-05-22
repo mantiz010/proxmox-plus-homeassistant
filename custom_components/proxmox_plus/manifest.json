@@ -1,0 +1,11 @@
+{
+  "domain": "proxmox_plus",
+  "name": "Proxmox Plus",
+  "codeowners": [],
+  "config_flow": true,
+  "documentation": "https://github.com/mantiz010/proxmox-plus-homeassistant",
+  "iot_class": "local_polling",
+  "requirements": [],
+  "version": "1.0.0"
+}
+
